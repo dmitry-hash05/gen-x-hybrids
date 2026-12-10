@@ -1,0 +1,5 @@
+.DS_Store
+__pycache__/
+*.pyc
+data/notes_log.json
+data/status_overrides.json
