@@ -1,0 +1,198 @@
+.boot-screen {
+  position: fixed;
+  inset: 0;
+  z-index: 200;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: radial-gradient(circle at center, #0d1d34 0%, #03060a 75%);
+  padding: 24px;
+}
+
+.boot-card {
+  width: min(820px, 96vw);
+  display: grid;
+  grid-template-columns: 270px 1fr;
+  gap: 24px;
+  padding: 24px;
+  align-items: center;
+}
+
+.boot-crest {
+  width: 100%;
+  border: 1px solid var(--border-gold);
+  box-shadow: 0 0 28px var(--gold-glow);
+}
+
+.boot-title {
+  font-family: var(--font-display);
+  font-size: 28px;
+  letter-spacing: 0.12em;
+  color: var(--gold);
+  margin: 6px 0;
+}
+
+.boot-sub {
+  color: var(--text-muted);
+  margin-bottom: 12px;
+}
+
+.boot-log {
+  font-family: var(--font-mono);
+  font-size: 11px;
+  color: var(--emerald);
+  background: rgba(2, 6, 12, 0.8);
+  border: 1px solid var(--border-dim);
+  padding: 10px;
+  min-height: 86px;
+  margin-bottom: 12px;
+  white-space: pre-line;
+}
+
+.boot-progress {
+  height: 4px;
+  background: rgba(56, 189, 248, 0.15);
+  margin-bottom: 14px;
+  overflow: hidden;
+}
+
+.boot-progress > span {
+  display: block;
+  height: 100%;
+  width: 0%;
+  background: linear-gradient(90deg, var(--cyan), var(--gold));
+  transition: width 0.25s ease;
+}
+
+.dossier-layout {
+  display: grid;
+  grid-template-columns: 300px minmax(0, 1fr);
+  gap: 16px;
+  align-items: start;
+}
+
+.roster-list {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.subject-card {
+  display: grid;
+  grid-template-columns: 62px 1fr;
+  gap: 10px;
+  padding: 10px;
+  cursor: pointer;
+  transition: transform 0.15s ease, border-color 0.15s ease;
+}
+
+.subject-card:hover {
+  transform: translateX(2px);
+  border-color: var(--cyan);
+}
+
+.subject-card.selected {
+  border-color: var(--gold);
+  background: linear-gradient(120deg, rgba(226, 168, 75, 0.14), rgba(10, 18, 32, 0.9));
+}
+
+.subject-thumb {
+  width: 62px;
+  height: 62px;
+  object-fit: cover;
+  border: 1px solid var(--border-dim);
+}
+
+.inspector-hero {
+  display: grid;
+  grid-template-columns: 160px 1fr 185px;
+  gap: 16px;
+  padding: 16px;
+  margin-bottom: 14px;
+}
+
+.hero-portrait {
+  width: 160px;
+  height: 185px;
+  object-fit: cover;
+  border: 1px solid var(--border-gold);
+}
+
+.tab-bar {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-bottom: 14px;
+}
+
+.grid-2 {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 14px;
+}
+
+.grid-3 {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 12px;
+}
+
+.video-hud-box video {
+  width: 100%;
+  max-height: 410px;
+  background: #000;
+  border: 1px solid var(--border-dim);
+}
+
+.media-gallery-img {
+  width: 100%;
+  height: 190px;
+  object-fit: cover;
+  border: 1px solid var(--border-dim);
+  cursor: zoom-in;
+}
+
+.lab-stage img {
+  width: 100%;
+  max-height: 420px;
+  object-fit: contain;
+  background: #03060b;
+  transition: filter 0.25s ease;
+}
+
+.filter-nv { filter: sepia(1) hue-rotate(85deg) saturate(2.5) contrast(1.25); }
+.filter-thermal { filter: invert(0.88) hue-rotate(190deg) saturate(3.2) contrast(1.3); }
+.filter-uv { filter: hue-rotate(235deg) saturate(2.4) contrast(1.45) brightness(1.08); }
+
+.profile-meta-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(195px, 1fr));
+  gap: 8px;
+  margin-bottom: 14px;
+}
+
+.profile-meta-item {
+  padding: 8px 10px;
+  border: 1px solid var(--border-dim);
+  background: rgba(4, 9, 17, 0.72);
+  font-size: 13px;
+}
+
+.bio-section {
+  margin-top: 12px;
+  padding-top: 10px;
+  border-top: 1px solid var(--border-dim);
+}
+
+.bio-paragraph {
+  color: var(--text-main);
+  font-size: 13.5px;
+  line-height: 1.55;
+  margin-bottom: 8px;
+}
+
+@media (max-width: 1050px) {
+  .dossier-layout, .inspector-hero, .grid-2, .grid-3, .boot-card {
+    grid-template-columns: 1fr;
+  }
+}
