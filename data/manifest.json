@@ -1,0 +1,33 @@
+{
+  "media_index": [
+    {"name": "Hailuo_Video_Generate video using character sheet at @image1. Make him walk on snow using @image2 as scene. Orbit_581346583594201094.mp4", "kind": "video", "size_bytes": 3393540, "linked_to": ["GX-02", "GX-05"]},
+    {"name": "Hailuo_Video_видео про вот эту нашу героиню Магдалену Зелинскую, где она представляется, говорит, что гибрид чело_578814092484042757.mp4", "kind": "video", "size_bytes": 2967120, "linked_to": ["GX-01", "INC-LAB-03"]},
+    {"name": "Hailuo_Video_можешь сделать анимацию флага, чтобы он как бы развивался по ветру и чтобы от него исходили чтобы ис_580896987441070083.mp4", "kind": "video", "size_bytes": 3846151, "linked_to": ["GX-04", "HQ-HERALD"]},
+    {"name": "Hailuo_Video_Можешь сделать видео, где наш персонаж рассказывает о себе и делая что-то со своим этим изобретением_580892329377042432.mp4", "kind": "video", "size_bytes": 2625931, "linked_to": ["GX-02", "INC-TAIGA-04"]},
+    {"name": "Hailuo_Video_Сгенерируй видео, используя character sheet на @image1.Сделаешь сцену, как Магдалена Зелинская заход_582041080938409990.mp4", "kind": "video", "size_bytes": 2184854, "linked_to": ["GX-01", "GX-06", "INC-MANOR-09"]},
+    {"name": "Hailuo_Video_сделаем видео, как она при расследовании, во время расследования рассматривает вещи, содержимое сумо_579887029169606662.mp4", "kind": "video", "size_bytes": 12151745, "linked_to": ["GX-01", "INC-KRK-02"]},
+    {"name": "Hailuo_Video_Сделай мне видео с представлением этого персонажа По имени Генри Монтгомери, который занимается гене_576990256285396998.mp4", "kind": "video", "size_bytes": 3262788, "linked_to": ["GX-03", "INC-GEN-01"]},
+    {"name": "incidents.json", "kind": "registry", "size_bytes": 7030, "linked_to": []},
+    {"name": "manifest.json", "kind": "registry", "size_bytes": 5253, "linked_to": []},
+    {"name": "organization.json", "kind": "registry", "size_bytes": 3100, "linked_to": []},
+    {"name": "status_overrides.json", "kind": "registry", "size_bytes": 30, "linked_to": []},
+    {"name": "subjects_archive.json", "kind": "registry", "size_bytes": 9456, "linked_to": []},
+    {"name": "subjects_core.json", "kind": "registry", "size_bytes": 14194, "linked_to": []},
+    {"name": "subjects_custom.json", "kind": "registry", "size_bytes": 3, "linked_to": []},
+    {"name": "subjects_operatives.json", "kind": "registry", "size_bytes": 9202, "linked_to": []},
+    {"name": "Винтажный лист персонажа_ Магдалена Зелиньска.png", "kind": "image", "size_bytes": 2880323, "linked_to": ["GX-01", "INC-MANOR-09"]},
+    {"name": "Ген‑Икс_ Сергей Крылов — тигриный гибрид.png", "kind": "image", "size_bytes": 3339185, "linked_to": ["GX-02", "INC-TAIGA-04"]},
+    {"name": "Геральдическое знамя Gen-X Hybrids.png", "kind": "image", "size_bytes": 3246253, "linked_to": ["GX-03", "GX-04", "HQ-HERALD", "INC-GEN-01"]},
+    {"name": "Магдалена Зелиньска_ лист персонажа.png", "kind": "image", "size_bytes": 2933234, "linked_to": ["GX-01", "INC-MANOR-09"]},
+    {"name": "Ночная криминалистика на площади.png", "kind": "image", "size_bytes": 2254441, "linked_to": ["GX-01", "GX-06", "INC-KRK-02"]},
+    {"name": "Ночная улика на мокрой площади.png", "kind": "image", "size_bytes": 2263357, "linked_to": ["GX-01", "GX-06", "INC-KRK-02"]},
+    {"name": "Офели Бомон — Онфлёр, гавань Нормандии.jpg", "kind": "image", "size_bytes": 439393, "linked_to": ["GX-07", "INC-NOR-07"]},
+    {"name": "Офели Бомон — портрет в Онфлёре.jpg", "kind": "image", "size_bytes": 387201, "linked_to": ["GX-07", "INC-NOR-07"]},
+    {"name": "Рыжая следовательница в винтажной лаборатории (1).png", "kind": "image", "size_bytes": 3191972, "linked_to": []},
+    {"name": "Рыжая следовательница в винтажной лаборатории.png", "kind": "image", "size_bytes": 2219168, "linked_to": ["GX-01", "INC-LAB-03"]},
+    {"name": "Рыжеволосая криминалистка в лаборатории(1).png", "kind": "image", "size_bytes": 3288286, "linked_to": ["GX-01", "INC-LAB-03"]},
+    {"name": "Сергей Крылов_ лист персонажа тигрида.png", "kind": "image", "size_bytes": 3075036, "linked_to": ["GX-02", "INC-GEN-01"]},
+    {"name": "Тигрогибрид чинит полевой блок питания.png", "kind": "image", "size_bytes": 2536953, "linked_to": ["GX-02", "GX-05", "INC-TAIGA-04"]}
+  ],
+  "stats": {"total_subjects": 7, "active_field": 4, "incidents_count": 6, "media_files": 20, "data_files": 28}
+}
